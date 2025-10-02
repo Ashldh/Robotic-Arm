@@ -1,0 +1,346 @@
+<?xml version='1.0' encoding='utf-8'?>
+<robot name="robotic_arm">
+    <link name="final_Design_coupler3-v4">
+        <inertial>
+            <origin xyz="-6.483457959411378e-14 2.4306362358021464e-16 -0.0184607738022" rpy="0.0 0.0 0.0" />
+            <mass value="0.5809139614165643" />
+            <inertia ixx="0.0011103061190577382" iyy="0.001110306119199656" izz="0.0016800420139119405" ixy="4.0272425394496107e-17" iyz="4.02357260755566e-18" ixz="-2.2434167556970815e-16" />
+        </inertial>
+        <visual name="final_Design_coupler3-v4_visual">
+            <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+            <geometry>
+                <mesh filename="meshes/final_Design_coupler3-v4.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </visual>
+        <collision name="final_Design_coupler3-v4_collision">
+            <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+            <geometry>
+                <mesh filename="meshes/final_Design_coupler3-v4.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </collision>
+    </link>
+    <link name="Part40-v2">
+        <inertial>
+            <origin xyz="0.012094629938951662 -2.2236011877666808e-09 0.03820769879557461" rpy="0.0 -0.0 -1.8909140209225187e-124" />
+            <mass value="0.2004093242556719" />
+            <inertia ixx="0.0002548068635912902" iyy="0.00019536373928178422" izz="0.0001265214124441581" ixy="3.87339373874788e-12" iyz="9.30206736907778e-13" ixz="-3.872863979276045e-05" />
+        </inertial>
+        <visual name="Part40-v2_visual">
+            <origin xyz="-2.6292855157649276e-19 -1.976390680811877e-32 7.077671781985373e-18" rpy="-1.3882593377858932e-15 -2.9536159547608738e-15 4.430483757643137e-15" />
+            <geometry>
+                <mesh filename="meshes/Part40-v2.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </visual>
+        <collision name="Part40-v2_collision">
+            <origin xyz="-2.6292855157649276e-19 -1.976390680811877e-32 7.077671781985373e-18" rpy="-1.3882593377858932e-15 -2.9536159547608738e-15 4.430483757643137e-15" />
+            <geometry>
+                <mesh filename="meshes/Part40-v2.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </collision>
+    </link>
+    <link name="part41-v4">
+        <inertial>
+            <origin xyz="-0.022544105199323646 0.0003207728667204446 0.1696461972859513" rpy="0.0 -0.0 0.0" />
+            <mass value="0.257680955234724" />
+            <inertia ixx="0.0032545416557465366" iyy="0.003209646127256849" izz="9.568684148798386e-05" ixy="2.0325195745284523e-07" iyz="2.995978698870645e-06" ixz="-5.163584259806203e-06" />
+        </inertial>
+        <visual name="part41-v4_visual">
+            <origin xyz="6.932232565759478e-15 0.050938704595023795 0.016913132048043157" rpy="2.7403203739140094e-15 -1.5707963267948932 0" />
+            <geometry>
+                <mesh filename="meshes/part41-v4.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </visual>
+        <collision name="part41-v4_collision">
+            <origin xyz="6.932232565759478e-15 0.050938704595023795 0.016913132048043157" rpy="2.7403203739140094e-15 -1.5707963267948932 0" />
+            <geometry>
+                <mesh filename="meshes/part41-v4.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </collision>
+    </link>
+    <link name="urdf_motor_3-v3">
+        <inertial>
+            <origin xyz="0.026131955132203687 8.11682565604599e-11 2.2311485992076997e-13" rpy="-2.7110999934797494e-62 -0.0 0.0" />
+            <mass value="0.06817312087853179" />
+            <inertia ixx="1.2951757922724583e-05" iyy="2.6563450061828364e-05" izz="1.806899168566716e-05" ixy="-6.375799725934966e-14" iyz="5.0458264631317755e-15" ixz="5.7796649410857255e-15" />
+        </inertial>
+        <visual name="urdf_motor_3-v3_visual">
+            <origin xyz="0.053000000000231536 0.010000000148108666 0.02000000000000308" rpy="-1.5707963267948928 -2.6893789906829257e-15 -1.570796326794901" />
+            <geometry>
+                <mesh filename="meshes/urdf_motor_3-v3.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </visual>
+        <collision name="urdf_motor_3-v3_collision">
+            <origin xyz="0.053000000000231536 0.010000000148108666 0.02000000000000308" rpy="-1.5707963267948928 -2.6893789906829257e-15 -1.570796326794901" />
+            <geometry>
+                <mesh filename="meshes/urdf_motor_3-v3.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </collision>
+    </link>
+    <link name="urdf_bracket-v3">
+        <inertial>
+            <origin xyz="-0.029000000256350248 0.02626017807814307 2.6678748321629087e-10" rpy="0.0 -0.0 0.0" />
+            <mass value="0.03390017251235198" />
+            <inertia ixx="6.3099315803054334e-06" iyy="1.597212164086777e-05" izz="1.5960896774143418e-05" ixy="4.33625574683405e-14" iyz="-1.5851435117937334e-14" ixz="1.4507065421251772e-19" />
+        </inertial>
+        <visual name="urdf_bracket-v3_visual">
+            <origin xyz="-0.001999999999993971 2.2808421817899217e-13 -0.009999999851893744" rpy="1.5707963267948921 8.894080480262206e-15 1.5707963267949159" />
+            <geometry>
+                <mesh filename="meshes/urdf_bracket-v3.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </visual>
+        <collision name="urdf_bracket-v3_collision">
+            <origin xyz="-0.001999999999993971 2.2808421817899217e-13 -0.009999999851893744" rpy="1.5707963267948921 8.894080480262206e-15 1.5707963267949159" />
+            <geometry>
+                <mesh filename="meshes/urdf_bracket-v3.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </collision>
+    </link>
+    <link name="second_motor-v1">
+        <inertial>
+            <origin xyz="3.621991595537111e-14 4.8289137240743223e-17 0.013866006317467339" rpy="-1.9446922743316068e-62 -0.0 0.0" />
+            <mass value="0.27549725536757647" />
+            <inertia ixx="8.358756494623339e-05" iyy="8.35875649462098e-05" izz="0.00014700747594906922" ixy="-2.1153944389330928e-20" iyz="-3.2571315675832726e-19" ixz="5.472193484357486e-19" />
+        </inertial>
+        <visual name="second_motor-v1_visual">
+            <origin xyz="3.624656130796211e-14 2.664535259100375e-17 0.02350000000001093" rpy="-3.141592653589792 8.447158210790893e-16 3.305492083544757e-15" />
+            <geometry>
+                <mesh filename="meshes/second_motor-v1.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </visual>
+        <collision name="second_motor-v1_collision">
+            <origin xyz="3.624656130796211e-14 2.664535259100375e-17 0.02350000000001093" rpy="-3.141592653589792 8.447158210790893e-16 3.305492083544757e-15" />
+            <geometry>
+                <mesh filename="meshes/second_motor-v1.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </collision>
+    </link>
+    <link name="third_motor-v1">
+        <inertial>
+            <origin xyz="0.01386600631745856 -9.060556040095157e-13 -2.1437074337882224e-13" rpy="0.0 -0.0 0.0" />
+            <mass value="0.27549725536757647" />
+            <inertia ixx="0.00014700747594906943" iyy="8.358756494621783e-05" izz="8.358756494622558e-05" ixy="-6.937213119495839e-19" iyz="-8.537778698631435e-18" ixz="-5.421010862427474e-19" />
+        </inertial>
+        <visual name="third_motor-v1_visual">
+            <origin xyz="0.023500000000002214 -9.061396077925125e-13 -2.1437074337882224e-13" rpy="-3.1415926535897842 1.570796326794893 0" />
+            <geometry>
+                <mesh filename="meshes/third_motor-v1.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </visual>
+        <collision name="third_motor-v1_collision">
+            <origin xyz="0.023500000000002214 -9.061396077925125e-13 -2.1437074337882224e-13" rpy="-3.1415926535897842 1.570796326794893 0" />
+            <geometry>
+                <mesh filename="meshes/third_motor-v1.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </collision>
+    </link>
+    <link name="top_motor-v2">
+        <inertial>
+            <origin xyz="1.1417905465152749e-17 4.1266050933949e-18 -0.013866006317458011" rpy="0.0 -0.0 0.0" />
+            <mass value="0.27549725536757647" />
+            <inertia ixx="8.358756494617819e-05" iyy="8.358756494618206e-05" izz="0.00014700747594902251" ixy="-1.2118919373485658e-20" iyz="-4.299930270313684e-19" ixz="-1.3509538446498878e-19" />
+        </inertial>
+        <visual name="top_motor-v2_visual">
+            <origin xyz="1.2357245082880373e-17 0.0 -0.023500000000000076" rpy="-3.935385486283084e-15 4.0245571407772257e-16 0.0" />
+            <geometry>
+                <mesh filename="meshes/top_motor-v2.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </visual>
+        <collision name="top_motor-v2_collision">
+            <origin xyz="1.2357245082880373e-17 0.0 -0.023500000000000076" rpy="-3.935385486283084e-15 4.0245571407772257e-16 0.0" />
+            <geometry>
+                <mesh filename="meshes/top_motor-v2.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </collision>
+    </link>
+    <link name="urdf_servo_3-v3">
+        <inertial>
+            <origin xyz="0.02184747781800965 2.2261362451032406e-10 7.003698820861271e-05" rpy="-6.420665840347287e-92 -0.0 0.0" />
+            <mass value="0.06984715040790523" />
+            <inertia ixx="1.1633599217789742e-05" iyy="2.0478402968628073e-05" izz="1.3475969261135534e-05" ixy="-5.383447430819927e-18" iyz="-1.8012354354716553e-18" ixz="-1.230439288907835e-07" />
+        </inertial>
+        <visual name="urdf_servo_3-v3_visual">
+            <origin xyz="2.299316292919684e-13 2.2261198662221205e-10 -4.023275002040805e-10" rpy="1.5707963267948877 1.9407529151145055e-14 -8.672035875336296e-15" />
+            <geometry>
+                <mesh filename="meshes/urdf_servo_3-v3.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </visual>
+        <collision name="urdf_servo_3-v3_collision">
+            <origin xyz="2.299316292919684e-13 2.2261198662221205e-10 -4.023275002040805e-10" rpy="1.5707963267948877 1.9407529151145055e-14 -8.672035875336296e-15" />
+            <geometry>
+                <mesh filename="meshes/urdf_servo_3-v3.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </collision>
+    </link>
+    <link name="urdf_plate-v1">
+        <inertial>
+            <origin xyz="0.01931258521030145 -0.01178053823641495 -0.00030251826759170486" rpy="0.0 -0.0 0.0" />
+            <mass value="0.028666083384116282" />
+            <inertia ixx="1.3323555257833537e-05" iyy="2.0944151268739025e-05" izz="1.0198913161996864e-05" ixy="1.9093191698531155e-06" iyz="-1.0597353961601844e-07" ixz="2.4474910565570017e-07" />
+        </inertial>
+        <visual name="urdf_plate-v1_visual">
+            <origin xyz="0.011000000000239539 -0.01099999994130133 -4.023263877606098e-10" rpy="-1.925743462661786e-14 -9.004657050674693e-15 -1.5707963267949023" />
+            <geometry>
+                <mesh filename="meshes/urdf_plate-v1.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </visual>
+        <collision name="urdf_plate-v1_collision">
+            <origin xyz="0.011000000000239539 -0.01099999994130133 -4.023263877606098e-10" rpy="-1.925743462661786e-14 -9.004657050674693e-15 -1.5707963267949023" />
+            <geometry>
+                <mesh filename="meshes/urdf_plate-v1.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </collision>
+    </link>
+    <link name="servo_motor-v3">
+        <inertial>
+            <origin xyz="-0.004999998308269227 -0.011325918849813267 -0.023977284795100674" rpy="0.0 -0.0 0.0" />
+            <mass value="0.08434805907100236" />
+            <inertia ixx="2.2418799008066993e-05" iyy="1.4410517351029495e-05" izz="1.335003315624389e-05" ixy="-2.37136287169204e-12" iyz="-2.3396429615485613e-07" ixz="-1.965542745924198e-12" />
+        </inertial>
+        <visual name="servo_motor-v3_visual">
+            <origin xyz="-0.004999999925254315 -0.012550000058698357 -0.024249999597673544" rpy="-5.964789605989574e-15 1.5707963267948806 0" />
+            <geometry>
+                <mesh filename="meshes/servo_motor-v3.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </visual>
+        <collision name="servo_motor-v3_collision">
+            <origin xyz="-0.004999999925254315 -0.012550000058698357 -0.024249999597673544" rpy="-5.964789605989574e-15 1.5707963267948806 0" />
+            <geometry>
+                <mesh filename="meshes/servo_motor-v3.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </collision>
+    </link>
+    <link name="urdf_right_4-v3">
+        <inertial>
+            <origin xyz="0.05296795986733486 0.0014535453633009432 0.024677968650913328" rpy="0.0 -0.0 0.0" />
+            <mass value="0.02293908544875141" />
+            <inertia ixx="1.3776999222320264e-05" iyy="7.148856670849933e-05" izz="5.790439543583263e-05" ixy="-5.6444149052186504e-08" iyz="-2.6297540457688364e-08" ixz="-2.4821365191675252e-05" />
+        </inertial>
+        <visual name="urdf_right_4-v3_visual">
+            <origin xyz="3.9408685381658874e-09 0.005000000058697665 -0.07000000040232726" rpy="1.570796326794893 -1.570796326794877 0" />
+            <geometry>
+                <mesh filename="meshes/urdf_right_4-v3.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </visual>
+        <collision name="urdf_right_4-v3_collision">
+            <origin xyz="3.9408685381658874e-09 0.005000000058697665 -0.07000000040232726" rpy="1.570796326794893 -1.570796326794877 0" />
+            <geometry>
+                <mesh filename="meshes/urdf_right_4-v3.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </collision>
+    </link>
+    <link name="left_1-v3">
+        <inertial>
+            <origin xyz="0.05296547709509668 0.001453545363230937 -0.024678873110028105" rpy="0.0 -0.0 0.0" />
+            <mass value="0.022939085448751464" />
+            <inertia ixx="1.377771580933703e-05" iyy="7.148111127728597e-05" izz="5.789622341760385e-05" ixy="-5.644150328598489e-08" iyz="2.629850337091598e-08" ixz="2.4821867973345065e-05" />
+        </inertial>
+        <visual name="left_1-v3_visual">
+            <origin xyz="3.9408708119026415e-09 -0.001999999941301374 0.06999999959767479" rpy="-1.570796326794891 1.5707963267948792 0" />
+            <geometry>
+                <mesh filename="meshes/left_1-v3.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </visual>
+        <collision name="left_1-v3_collision">
+            <origin xyz="3.9408708119026415e-09 -0.001999999941301374 0.06999999959767479" rpy="-1.570796326794891 1.5707963267948792 0" />
+            <geometry>
+                <mesh filename="meshes/left_1-v3.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </collision>
+    </link>
+    <link name="second_arm-v4">
+        <inertial>
+            <origin xyz="-0.02379890072286754 0.0003836575509300033 0.13822121998875403" rpy="0.0 -0.0 0.0" />
+            <mass value="0.21498072923241776" />
+            <inertia ixx="0.001984128972104246" iyy="0.0019808795058378903" izz="6.635082757330097e-05" ixy="9.819411809633837e-08" iyz="3.7635221952931757e-07" ixz="3.5913324156806696e-05" />
+        </inertial>
+        <visual name="second_arm-v4_visual">
+            <origin xyz="-1.6198153929281034e-15 0.050938704595452425 0.016913132047729817" rpy="-4.593547764386594e-15 -1.5707963267948921 0" />
+            <geometry>
+                <mesh filename="meshes/second_arm-v4.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </visual>
+        <collision name="second_arm-v4_collision">
+            <origin xyz="-1.6198153929281034e-15 0.050938704595452425 0.016913132047729817" rpy="-4.593547764386594e-15 -1.5707963267948921 0" />
+            <geometry>
+                <mesh filename="meshes/second_arm-v4.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </collision>
+    </link>
+    <joint name="urdf_motor_3-v3_Revolute-54" type="revolute">
+        <origin xyz="0.038999999999999986 1.5329834237446286e-32 0.029000000000000005" rpy="-1.5707963267948966 -1.5707963267948966 0" />
+        <parent link="urdf_motor_3-v3" />
+        <child link="urdf_bracket-v3" />
+        <axis xyz="1.0 3.944304526105059e-31 8.757697983027417e-31" />
+        <limit lower="-1.832596" upper="1.832596" effort="1000000" velocity="1000000" />
+    </joint>
+    <joint name="Part40-v2_Rigid-79" type="fixed">
+        <origin xyz="0.0195 -7.584299869893266e-64 0.054000000000000006" rpy="3.141592653589793 -1.5707963267948966 0" />
+        <parent link="Part40-v2" />
+        <child link="second_motor-v1" />
+    </joint>
+    <joint name="second_motor-v1_Revolute-80" type="revolute">
+        <origin xyz="0.0 1.1661051657766503e-34 -0.0005000000000000004" rpy="3.141592653589793 -1.5707963267948966 0" />
+        <parent link="second_motor-v1" />
+        <child link="part41-v4" />
+        <axis xyz="-1.0 -0.0 -3.944304526105059e-31" />
+        <limit lower="-1.570796" upper="1.570796" effort="1000000" velocity="1000000" />
+    </joint>
+    <joint name="part41-v4_Rigid-81" type="fixed">
+        <origin xyz="-0.025 -3.2315890458474587e-32 0.30000000000000004" rpy="-3.1415926535897865 1.9721522630525295e-31 -3.944304526105059e-31" />
+        <parent link="part41-v4" />
+        <child link="third_motor-v1" />
+    </joint>
+    <joint name="final_Design_coupler3-v4_Rigid-86" type="fixed">
+        <origin xyz="0.0 0.0 0.0" rpy="0.0 -0.0 0.0" />
+        <parent link="final_Design_coupler3-v4" />
+        <child link="top_motor-v2" />
+    </joint>
+    <joint name="urdf_bracket-v3_Rigid-90" type="fixed">
+        <origin xyz="-0.028999999999999998 0.027000000000000027 -2.0147624937388026e-33" rpy="1.5707963267948966 -1.1030030071431526e-30 1.5707963267948966" />
+        <parent link="urdf_bracket-v3" />
+        <child link="urdf_servo_3-v3" />
+    </joint>
+    <joint name="top_motor-v2_Revolute-93" type="continuous">
+        <origin xyz="0.0 0.0 0.0005" rpy="0.0 4.930380657631324e-32 3.8893845486632136e-62" />
+        <parent link="top_motor-v2" />
+        <child link="Part40-v2" />
+        <axis xyz="-4.930380657631324e-32 0.0 1.0" />
+    </joint>
+    <joint name="urdf_servo_3-v3_Revolute-94" type="continuous">
+        <origin xyz="0.05059999999999988 -5.581195216144341e-32 0.012015" rpy="-7.888609052210118e-31 -6.260655307622945e-61 -7.936323458530276e-31" />
+        <parent link="urdf_servo_3-v3" />
+        <child link="urdf_plate-v1" />
+        <axis xyz="1.0 7.555171444259244e-31 0.0" />
+    </joint>
+    <joint name="urdf_plate-v1_Revolute-95" type="revolute">
+        <origin xyz="0.03739957000000004 -0.025 0.01575" rpy="0.0 -7.200265375932814e-31 -3.0937066129012505e-31" />
+        <parent link="urdf_plate-v1" />
+        <child link="urdf_right_4-v3" />
+        <axis xyz="0.0 -1.0 0.0" />
+        <limit lower="0.0" upper="0.436332" effort="1000000" velocity="1000000" />
+    </joint>
+    <joint name="urdf_plate-v1_Revolute-98" type="revolute">
+        <origin xyz="0.03739957000000004 -0.025 -0.024249999999999997" rpy="0.0 -7.200265375932814e-31 -3.0937066129012505e-31" />
+        <parent link="urdf_plate-v1" />
+        <child link="left_1-v3" />
+        <axis xyz="0.0 -1.0 0.0" />
+        <limit lower="-0.349066" upper="0.0" effort="1000000" velocity="1000000" />
+    </joint>
+    <joint name="third_motor-v1_Revolute-102" type="revolute">
+        <origin xyz="-0.0005000000000000004 0.0 0.0" rpy="3.1415926535897865 1.9721522630525295e-31 -1.377146564761033e-45" />
+        <parent link="third_motor-v1" />
+        <child link="second_arm-v4" />
+        <axis xyz="-1.0 0.0 -0.0" />
+        <limit lower="-1.570796" upper="1.570796" effort="1000000" velocity="1000000" />
+    </joint>
+    <joint name="urdf_plate-v1_Rigid-104" type="fixed">
+        <origin xyz="0.016000000000000087 -0.003 -0.024249999999999997" rpy="3.141592653589793 -7.200265375932814e-31 -3.0937066129012505e-31" />
+        <parent link="urdf_plate-v1" />
+        <child link="servo_motor-v3" />
+    </joint>
+    <joint name="second_arm-v4_Rigid-106" type="fixed">
+        <origin xyz="-0.025 -1.0259196758916937e-31 0.26099999999999995" rpy="-3.141592653589793 -1.5707963267948966 0" />
+        <parent link="second_arm-v4" />
+        <child link="urdf_motor_3-v3" />
+    </joint>
+</robot>
